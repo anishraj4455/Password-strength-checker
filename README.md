@@ -1,6 +1,23 @@
-# Hello, I'm Anish Raj just learned python and this is my first project.
-# The is just related to password strength checker.
-# password should be long and not easily to be hace
+Password Strength Checker
+
+As a beginner in Python project that evaluates password strength using basic security rules.
+
+The program checks whether a password meets important criteria, including:
+
+- Minimum password length
+- At least one uppercase letter
+- At least one lowercase letter
+- At least one digit
+- At least one special character
+
+It classifies passwords as Weak, Moderate, or Strong based on the checks they pass.
+
+Technologies Used: Python, Regular Expressions ("re")
+
+Purpose: This project demonstrates basic Python programming, input validation, and introductory cybersecurity concepts.
+
+Note: This is an educational project and does not replace professional password-security tools.
+
 import re
 
 def check_password(p):
